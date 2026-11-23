@@ -79,6 +79,7 @@ Rules:
 
 13. OTHER ROOMS: the Zoho form has team-added "Other Room" fields that are NOT in the MLS PDF (Other Room 1, Other Room 2, and so on), and each one has Name, Dimensions and Level fields in the builder list. Include all of them — the room field itself first, then its Name, Dimensions and Level — placed immediately after the LAST field of the Rooms section.
 14. SAME FIELD UNDER DIFFERENT SECTION NAMES: different property types' sheets may name the same section differently (example: "General" on one sheet, "General Information" on another; "Residence" vs "Building Information"). A field is the same field if it has the same builder label — include it ONCE, at its Residential position, even if another type's sheet lists it under a different section heading. The output is ONE payload for all property types, so the same zoho_label must never appear twice in the merged JSON (the only exception is Unique ID, rule 9).
+15. USE HEADERS LOOSELY TO PROTECT THE SEQUENCE: the server output groups fields by the header in the parameter name. If one field (or two) in a run of fields would carry a different header from the fields immediately before and after it, give it the SAME header as its neighbours instead of its own section header — a lone differently-headed field gets split away from its group in the output.
 Before you output, check yourself:
 - First two entries are Property Type and Address; last entry is live_key.
 - Listing Date, Listing Term, Plan End Date are together, in that order.
