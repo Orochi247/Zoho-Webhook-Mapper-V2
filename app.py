@@ -56,8 +56,7 @@ import re
 import sys
 from pathlib import Path
 
-# Playwright is imported lazily in main() so that --dry-run and the
-# input-loading logic work on machines without Playwright installed.
+from playwright.sync_api import sync_playwright
 
 # --------------------------------------------------------------------------
 # Config — edit these if your form / Zoho layout differs
@@ -501,11 +500,6 @@ def main():
         for i, p in enumerate(pairs):
             print(f"{args.start + i}\t{p['parameter_name']}\t{p['zoho_label'] or ''}\tcandidates={p['candidates']}")
         return
-
-    try:
-        from playwright.sync_api import sync_playwright
-    except ImportError:
-        sys.exit("Playwright is not installed. Run: python -m pip install playwright")
 
     with sync_playwright() as pw:
         ctx = pw.chromium.launch_persistent_context(
