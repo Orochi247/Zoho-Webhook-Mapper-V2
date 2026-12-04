@@ -58,11 +58,13 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
+# --------------------------------------------------------------------------
 # Config — edit these if your form / Zoho layout differs
+# --------------------------------------------------------------------------
 
 WEBHOOK_URL = (
     "https://forms.zoho.com/houzeo/form/"
-    "FLGulfCoastMLSDataInputForm/integrate"
+    "FLIndianRiverCountyMLSDataInputForm/integrate"
     # The NABOR test form (Shreyan's default, as in the GitHub repo's app.py).
     # Pass --url for any other form.
 )
@@ -138,8 +140,10 @@ STANDARD_BOTTOM = [
     ("live_key", "live_key"),
 ]
 
+# --------------------------------------------------------------------------
 # Input loading — returns a list of dicts:
 #   {"parameter_name": str, "zoho_label": str | None, "candidates": [str]}
+# --------------------------------------------------------------------------
 
 def label_candidates(parameter_name, zoho_label):
     """Dropdown labels to try, best first.
@@ -239,7 +243,9 @@ def add_standard_fields(pairs):
     bottom = [_pair(p, z) for p, z in STANDARD_BOTTOM if p not in have]
     return top + pairs + bottom
 
+# --------------------------------------------------------------------------
 # Page actions
+# --------------------------------------------------------------------------
 
 def fill_left(row, parameter_name):
     box = row.locator("input[elname='param_name']").first
@@ -305,7 +311,12 @@ def _norm_label(s):
 
 def _select_via_select2_ui(page, row, candidates):
     """Fallback: click the visible Select2 box in this row, type the label
-    in its search box if one appears, and click the matching result."""
+    in its search box if one appears, and click the matching result.
+    Returns the candidate that was verifiably selected, else None.
+    The result list can arrive a beat after typing (Zoho loads it on
+    demand), so each candidate gets a few lookup retries; and the choice
+    is verified by reading the row's native select back, so a click that
+    did not actually change the value is never reported as success."""
     box = row.locator(".select2-selection, .select2-container").first
     if box.count() == 0:
         return None
@@ -315,20 +326,42 @@ def _select_via_select2_ui(page, row, candidates):
         page.wait_for_timeout(SETTLE_MS)
     except Exception:
         return None
+    select = row.locator(FIELD_SELECT).first
     for cand in candidates:
         # Select2 often shows a search input at the top of the open dropdown.
         try:
             search = page.locator(".select2-search__field").first
             if search.count() > 0 and search.is_visible():
                 search.fill(cand)
-                page.wait_for_timeout(SETTLE_MS)
         except Exception:
             pass
-        opt = _visible_option(page, cand)
-        if opt is not None:
-            opt.click()
+        opt = None
+        for _ in range(3):
             page.wait_for_timeout(SETTLE_MS)
-            return cand
+            opt = _visible_option(page, cand)
+            if opt is not None:
+                break
+        if opt is not None:
+            try:
+                opt.click()
+                page.wait_for_timeout(SETTLE_MS)
+            except Exception:
+                continue
+            if select.count() == 0:
+                return cand  # no native select to verify against
+            try:
+                chosen = select.evaluate(
+                    "el => el.options[el.selectedIndex] ? el.options[el.selectedIndex].text.trim() : ''")
+            except Exception:
+                return cand  # could not read back; take the click at face value
+            if _norm_label(chosen) == _norm_label(cand):
+                return cand
+            # The click did not land on this candidate; reopen and try the next.
+            try:
+                box.click()
+                page.wait_for_timeout(SETTLE_MS)
+            except Exception:
+                return None
     try:
         page.keyboard.press("Escape")
     except Exception:
@@ -381,6 +414,14 @@ def select_right(page, row, candidates):
                     return cand
                 except Exception:
                     continue
+            # No candidate matched the native <select>'s option list. On
+            # this Zoho page that list holds only the currently selected
+            # option — the full field list loads only when the Select2
+            # dropdown is opened — so a miss here does NOT mean the label
+            # is wrong. Try the visible Select2 dropdown before failing.
+            used = _select_via_select2_ui(page, row, candidates)
+            if used:
+                return used
             close = difflib.get_close_matches(
                 _norm_label(candidates[0]),
                 [_norm_label(t) for t in dict.fromkeys(texts)],
@@ -388,7 +429,8 @@ def select_right(page, row, candidates):
             hint = f"; closest options in this row's dropdown: {close}" if close else ""
             raise RuntimeError(
                 f"no <option> with exact text matched; tried {candidates}{hint} "
-                "— the file's label probably differs from the Zoho label; fix the file")
+                "(native list and Select2 dropdown both tried) — the file's label "
+                "probably differs from the Zoho label; fix the file")
         # Could not read the option list at all: last-resort UI path.
         used = _select_via_select2_ui(page, row, candidates)
         if used:
@@ -446,7 +488,9 @@ def inspect_page(page):
     Path("inspect.txt").write_text("\n".join(out), encoding="utf-8")
     print("Wrote inspect.txt — share it if the dropdown selectors need fixing.")
 
-# Main Function
+# --------------------------------------------------------------------------
+# Main
+# --------------------------------------------------------------------------
 
 def main():
     ap = argparse.ArgumentParser(description="Zoho webhook mapper v2 — sets both sides, in input order.")

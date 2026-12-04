@@ -20,1413 +20,588 @@
     "section": "Standard (top)"
   },
   {
-    "parameter_name": "General_Property_Information_County",
-    "zoho_label": "County",
+    "parameter_name": "Address_Information_Listing_Type",
+    "zoho_label": "Listing Type",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "General Property Information"
+    "section": "Address Information"
   },
   {
-    "parameter_name": "General_Property_Information_PID",
-    "zoho_label": "Property ID",
+    "parameter_name": "Address_Information_Listing_Sub_Type",
+    "zoho_label": "Listing Sub-Type",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "General Property Information"
+    "section": "Address Information"
   },
   {
-    "parameter_name": "General_Property_Information_Unit_Apartment_Number",
-    "zoho_label": "Unit #",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_GEO_Area",
-    "zoho_label": "Geo Area",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Zoning_Code",
-    "zoho_label": "Zoning",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Land_Use_Code",
-    "zoho_label": "Land Use Code",
-    "property_types": [
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Development",
-    "zoho_label": "Development",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Sub_Condo_Name",
-    "zoho_label": "Sub/Condo Name",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Subdivision_Code",
-    "zoho_label": "Subdivision",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Home_Type",
+    "parameter_name": "Property_Type_Information_Type",
     "zoho_label": "Home Type",
     "property_types": [
       "residential"
     ],
-    "section": "General Property Information"
+    "section": "Property Type Information"
   },
   {
-    "parameter_name": "General_Property_Information_Builder_Product",
-    "zoho_label": "Builder Product",
+    "parameter_name": "Features_Continued_Design",
+    "zoho_label": "Design",
     "property_types": [
       "residential"
     ],
-    "section": "General Property Information"
+    "section": "Features Continued"
   },
   {
-    "parameter_name": "General_Property_Information_Total_Floors_In_Property",
-    "zoho_label": "Number of Floors",
+    "parameter_name": "General_Information_Ownership",
+    "zoho_label": "Ownership",
     "property_types": [
       "residential"
     ],
-    "section": "General Property Information"
+    "section": "General Information"
   },
   {
-    "parameter_name": "General_Property_Information_Units_In_Building",
-    "zoho_label": "Units in Building",
+    "parameter_name": "General_Information_Governing_Body",
+    "zoho_label": "Governing Body",
     "property_types": [
-      "residential",
-      "multi_family"
+      "residential"
     ],
-    "section": "General Property Information"
+    "section": "General Information"
   },
   {
-    "parameter_name": "General_Property_Information_Legal_Description",
-    "zoho_label": "Legal Description",
+    "parameter_name": "General_Information_Area",
+    "zoho_label": "Area",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "General Property Information"
+    "section": "General Information"
   },
   {
-    "parameter_name": "General_Property_Information_Status_Type",
-    "zoho_label": "Status Type",
+    "parameter_name": "General_Information_Range_Pricing",
+    "zoho_label": "Range Pricing",
     "property_types": [
       "residential",
-      "multi_family"
+      "multi_family",
+      "land"
     ],
-    "section": "General Property Information"
+    "section": "General Information"
   },
   {
-    "parameter_name": "General_Property_Information_List_Price",
+    "parameter_name": "General_Information_List_Price",
     "zoho_label": "List Price",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "General Property Information"
+    "section": "General Information"
   },
   {
-    "parameter_name": "General_Property_Information_Bedrooms",
+    "parameter_name": "General_Information_Subdivision",
+    "zoho_label": "Subdivision",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Project",
+    "zoho_label": "Project",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_County",
+    "zoho_label": "County",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Tax_Id_Number",
+    "zoho_label": "Tax ID Number",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "Address_Information_Unit_Number",
+    "zoho_label": "Unit Number",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "Address Information"
+  },
+  {
+    "parameter_name": "General_Information_Continued_Lot",
+    "zoho_label": "Lot Number",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "General Information Continued"
+  },
+  {
+    "parameter_name": "Features_Continued_Zoning",
+    "zoho_label": "Zoning",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "Features Continued"
+  },
+  {
+    "parameter_name": "General_Information_Number_Of_Lots",
+    "zoho_label": "Number of Lots",
+    "property_types": [
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Land_Use",
+    "zoho_label": "Land Use",
+    "property_types": [
+      "multi_family",
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Commercial_Zoning_Code",
+    "zoho_label": "Use Code",
+    "property_types": [
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "Remarks_Information_Legal",
+    "zoho_label": "Legal",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "Remarks Information"
+  },
+  {
+    "parameter_name": "General_Information_Continued_Land_Sq_Footage",
+    "zoho_label": "Lot Size",
+    "property_types": [
+      "land"
+    ],
+    "section": "General Information Continued"
+  },
+  {
+    "parameter_name": "General_Information_Depth",
+    "zoho_label": "Depth",
+    "property_types": [
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Acreage_Range",
+    "zoho_label": "Acreage Range",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Acreage",
+    "zoho_label": "Acreage",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Style",
+    "zoho_label": "Style",
+    "property_types": [
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Waterfront",
+    "zoho_label": "Waterfront",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "Features_Continued_Water_Attributes",
+    "zoho_label": "Water Attributes",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "Features Continued"
+  },
+  {
+    "parameter_name": "Additional_Information_Storm_Sewer",
+    "zoho_label": "Storm Sewer",
+    "property_types": [
+      "land"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Survey",
+    "zoho_label": "Survey",
+    "property_types": [
+      "land"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "General_Information_Coastal_Construction_Control_Line",
+    "zoho_label": "Coastal Construction Control Line",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Schools",
+    "zoho_label": "Schools",
+    "property_types": [
+      "residential"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_View",
+    "zoho_label": "View",
+    "property_types": [
+      "residential",
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Br_Number",
     "zoho_label": "Bedrooms",
     "property_types": [
       "residential"
     ],
-    "section": "General Property Information"
+    "section": "General Information"
   },
   {
-    "parameter_name": "General_Property_Information_Total_Bedrooms",
-    "zoho_label": "Bedrooms",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Full_Baths",
+    "parameter_name": "General_Information_Fb",
     "zoho_label": "Full Bathrooms",
     "property_types": [
-      "residential",
-      "multi_family"
+      "residential"
     ],
-    "section": "General Property Information"
+    "section": "General Information"
   },
   {
-    "parameter_name": "General_Property_Information_Half_Baths",
+    "parameter_name": "General_Information_Hb",
     "zoho_label": "Half Bathrooms",
     "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Multi_Family_Sub_Type",
-    "zoho_label": "Multi Family Sub-Type",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Den_Flex",
-    "zoho_label": "Den/Flex",
-    "property_types": [
       "residential"
     ],
-    "section": "General Property Information"
+    "section": "General Information"
   },
   {
-    "parameter_name": "General_Property_Information_Approx_Living_Area",
-    "zoho_label": "Finished Area",
+    "parameter_name": "General_Information_Comp_Land_Use_Plan",
+    "zoho_label": "Comp Land Use Plan",
     "property_types": [
-      "residential"
+      "multi_family",
+      "land"
     ],
-    "section": "General Property Information"
+    "section": "General Information"
   },
   {
-    "parameter_name": "General_Property_Information_Cable_Avail",
-    "zoho_label": "Cable Available",
+    "parameter_name": "Features_Continued_Elem",
+    "zoho_label": "Elementary School",
     "property_types": [
-      "residential",
-      "multi_family"
+      "multi_family",
+      "land"
     ],
-    "section": "General Property Information"
+    "section": "Features Continued"
   },
   {
-    "parameter_name": "General_Property_Information_Furnished",
-    "zoho_label": "Furnished",
-    "property_types": [
-      "residential"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Elevator",
-    "zoho_label": "Elevator",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Garage",
-    "zoho_label": "Garage",
-    "property_types": [
-      "residential"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Garage_Spaces",
-    "zoho_label": "Garage Spaces",
-    "property_types": [
-      "residential"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Garage_Type",
-    "zoho_label": "Garage Type",
-    "property_types": [
-      "residential"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Carport",
-    "zoho_label": "Carport",
-    "property_types": [
-      "residential"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Carport_Spaces",
-    "zoho_label": "Carport Spaces",
-    "property_types": [
-      "residential"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Carport_Type",
-    "zoho_label": "Carport Type",
-    "property_types": [
-      "residential"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Land_Lot_Sub_Type",
-    "zoho_label": "Land Lot Sub-Type",
+    "parameter_name": "Additional_Information_Max_Units",
+    "zoho_label": "Max Units",
     "property_types": [
       "land"
     ],
-    "section": "General Property Information"
+    "section": "Additional Information"
   },
   {
-    "parameter_name": "General_Property_Information_Rear_Exposure",
-    "zoho_label": "Rear Exposure",
+    "parameter_name": "General_Information_Continued_Sidewalk",
+    "zoho_label": "Sidewalk",
     "property_types": [
-      "residential",
       "land"
     ],
-    "section": "General Property Information"
+    "section": "General Information Continued"
   },
   {
-    "parameter_name": "General_Property_Information_Year_Built",
+    "parameter_name": "General_Information_Continued_Paved_Road",
+    "zoho_label": "Paved Road",
+    "property_types": [
+      "land"
+    ],
+    "section": "General Information Continued"
+  },
+  {
+    "parameter_name": "General_Information_Continued_Curbing",
+    "zoho_label": "Curbing",
+    "property_types": [
+      "land"
+    ],
+    "section": "General Information Continued"
+  },
+  {
+    "parameter_name": "General_Information_Continued_Alley",
+    "zoho_label": "Alley",
+    "property_types": [
+      "land"
+    ],
+    "section": "General Information Continued"
+  },
+  {
+    "parameter_name": "Additional_Information_Waterfront_Footage",
+    "zoho_label": "Waterfront Footage (Ocean Or River)",
+    "property_types": [
+      "land"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Features_Continued_Midl",
+    "zoho_label": "Middle School",
+    "property_types": [
+      "multi_family",
+      "land"
+    ],
+    "section": "Features Continued"
+  },
+  {
+    "parameter_name": "Features_Continued_High",
+    "zoho_label": "High school",
+    "property_types": [
+      "multi_family",
+      "land"
+    ],
+    "section": "Features Continued"
+  },
+  {
+    "parameter_name": "General_Information_Number_Efficiencies",
+    "zoho_label": "Number of Efficiencies",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Number_1_Bdrms",
+    "zoho_label": "Number of 1 Bedrooms",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Number_2_Bdrms",
+    "zoho_label": "Number of 2 Bedrooms",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Number_3_Bdrms",
+    "zoho_label": "Number of 3 Bedrooms",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Number_1_Bath",
+    "zoho_label": "Number of 1 Bathroom",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Number_2_Bath",
+    "zoho_label": "Number of 2 Bathroom",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Style",
+    "zoho_label": "Style",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Residential_Income",
+    "zoho_label": "Residential Income",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Car_Storage",
+    "zoho_label": "Car Storage",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Parking",
+    "zoho_label": "Parking",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "General_Information_Parking",
+    "zoho_label": "Parking",
+    "property_types": [
+      "residential"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Number_Parking_Spaces",
+    "zoho_label": "Number of Parking Spaces",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Roof",
+    "zoho_label": "Roof",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Fireplace",
+    "zoho_label": "Fireplace",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "General_Information_Fireplace",
+    "zoho_label": "Number of Fireplaces",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Year_Blt",
     "zoho_label": "Year Built",
     "property_types": [
       "residential",
       "multi_family"
     ],
-    "section": "General Property Information"
+    "section": "Additional Information"
   },
   {
-    "parameter_name": "General_Property_Information_Pets_Allowed",
-    "zoho_label": "Pets Allowed",
+    "parameter_name": "Additional_Information_Lead_Based_Paint_Disclosure",
+    "zoho_label": "Lead Based Paint Disclosure",
     "property_types": [
       "residential",
       "multi_family"
     ],
-    "section": "General Property Information"
+    "section": "Additional Information"
   },
   {
-    "parameter_name": "General_Property_Information_Pets",
-    "zoho_label": "Pets",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Pet_Limits_Breed",
-    "zoho_label": "Pet Limit - Breed",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Lot_Size_Acres",
-    "zoho_label": "Lot Size in Acres",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Lot_Frontage",
-    "zoho_label": "Lot Frontage",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Lot_Back",
-    "zoho_label": "Lot Back",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Lot_Right",
-    "zoho_label": "Lot Right",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Lot_Left",
-    "zoho_label": "Lot Left",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Legal_Unit",
-    "zoho_label": "Legal Unit",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Block",
-    "zoho_label": "Block",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Lot_Unit",
-    "zoho_label": "Lot/Unit",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Owner_Name",
-    "zoho_label": "Owner Name",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Ownership_Desc",
-    "zoho_label": "Ownership Description",
-    "property_types": [
-      "residential"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Measurement_Src_Liv_Area",
-    "zoho_label": "Measurement Source (Living Area)",
-    "property_types": [
-      "residential"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Measurement_Src_Total_Area",
-    "zoho_label": "Measurement Source (Total Area)",
-    "property_types": [
-      "residential"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Measurements_Src_Lot_Dim",
-    "zoho_label": "Measurements Source (Lot Dimensions)",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "General_Property_Information_Measurement_Src_Lot_Size",
-    "zoho_label": "Measurement Source (Lot Size)",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "General Property Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Master_Bedroom",
-    "zoho_label": "Master Bedroom",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Living_Room",
-    "zoho_label": "Living Room",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Den",
-    "zoho_label": "Den",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Bedroom",
-    "zoho_label": "Bedroom",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Family_Room",
-    "zoho_label": "Family Room",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Lanai",
-    "zoho_label": "Lanai",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Dining_Room",
-    "zoho_label": "Dining Room",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Utility_Room",
-    "zoho_label": "Utility Room",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Garage_Y_N",
-    "zoho_label": "Garage Y/N",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Kitchen",
-    "zoho_label": "Kitchen",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Great_Room",
-    "zoho_label": "Great Room",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Den_Length",
-    "zoho_label": "Den Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Den_Width",
-    "zoho_label": "Den Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Dining_Room_Length",
-    "zoho_label": "Dining Room Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Dining_Room_Width",
-    "zoho_label": "Dining Room Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Family_Room_Length",
-    "zoho_label": "Family Room Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Family_Room_Width",
-    "zoho_label": "Family Room Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Bedroom_Length",
-    "zoho_label": "Bedroom Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Bedroom_Width",
-    "zoho_label": "Bedroom Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Master_Bedroom_Length",
-    "zoho_label": "Master Bedroom Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Master_Bedroom_Width",
-    "zoho_label": "Master Bedroom Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Garage_Length",
-    "zoho_label": "Garage Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Garage_Width",
-    "zoho_label": "Garage Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Great_Room_Width",
-    "zoho_label": "Great Room Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Great_Room_Length",
-    "zoho_label": "Great Room Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Kitchen_Length",
-    "zoho_label": "Kitchen Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Kitchen_Width",
-    "zoho_label": "Kitchen Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Lanai_Length",
-    "zoho_label": "Lanai Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Lanai_Width",
-    "zoho_label": "Lanai Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Living_Room_Length",
-    "zoho_label": "Living Room Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Living_Room_Width",
-    "zoho_label": "Living Room Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Utility_Room_Length",
-    "zoho_label": "Utility Room Length",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Rooms_Dimensions_Information_Utility_Room_Width",
-    "zoho_label": "Utility Room Width",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Rooms & Dimensions Information"
-  },
-  {
-    "parameter_name": "Unit_Information_Units",
-    "zoho_label": "Units",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit Information"
-  },
-  {
-    "parameter_name": "Unit_1_Efficiency",
-    "zoho_label": "Unit 1 - Efficiency",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Furnished",
-    "zoho_label": "Unit 1 - Furnished",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Approx_Living_Area",
-    "zoho_label": "Unit 1 - Approx Living Area",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Current_Monthly_Gross_Income",
-    "zoho_label": "Unit 1 - Current Monthly Gross Income",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Full_Baths",
-    "zoho_label": "Unit 1 - Full Bathroom",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Half_Baths",
-    "zoho_label": "Unit 1 - Half Bathroom",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Bedrooms",
-    "zoho_label": "Unit 1 - Bedrooms",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Garage",
-    "zoho_label": "Unit 1 - Garage",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Garage_Spaces",
-    "zoho_label": "Unit 1 Garage Spaces",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Carport",
-    "zoho_label": "Unit 1 - Carport",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Carport_Spaces",
-    "zoho_label": "Unit 1 Carport Spaces",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Garage_Desc",
-    "zoho_label": "Unit 1 Garage Description",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Carport_Desc",
-    "zoho_label": "Unit 1 Carport Description",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Additional_Parking",
-    "zoho_label": "Unit 1 Additional Parking",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Rooms",
-    "zoho_label": "Unit 1 Rooms",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_1_Equipment_Included",
-    "zoho_label": "Unit 1 Equipment Included",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 1"
-  },
-  {
-    "parameter_name": "Unit_2_Efficiency",
-    "zoho_label": "Unit 2 - Efficiency",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Furnished",
-    "zoho_label": "Unit 2 - Furnished",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Approx_Living_Area",
-    "zoho_label": "Unit 2 - Approx Living Area",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Current_Monthly_Gross_Income",
-    "zoho_label": "Unit 2 - Current Monthly Gross Income",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Full_Baths",
-    "zoho_label": "Unit 2 - Full Bathroom",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Half_Baths",
-    "zoho_label": "Unit 2 - Half Bathroom",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Bedrooms",
-    "zoho_label": "Unit 2 - Bedrooms",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Garage",
-    "zoho_label": "Unit 2 - Garage",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Garage_Spaces",
-    "zoho_label": "Unit 2 Garage Spaces",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Carport",
-    "zoho_label": "Unit 2 - Carport",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Carport_Spaces",
-    "zoho_label": "Unit 2 Carport Spaces",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Garage_Desc",
-    "zoho_label": "Unit 2 Garage Description",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Carport_Desc",
-    "zoho_label": "Unit 2 Carport Description",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Additional_Parking",
-    "zoho_label": "Unit 2 Additional Parking",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Rooms",
-    "zoho_label": "Unit 2 Rooms",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_2_Equipment_Included",
-    "zoho_label": "Unit 2 Equipment Included",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 2"
-  },
-  {
-    "parameter_name": "Unit_3_Efficiency",
-    "zoho_label": "Unit 3 - Efficiency",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Furnished",
-    "zoho_label": "Unit 3 - Furnished",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Approx_Living_Area",
-    "zoho_label": "Unit 3 - Approx Living Area",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Current_Monthly_Gross_Income",
-    "zoho_label": "Unit 3 - Current Monthly Gross Income",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Full_Baths",
-    "zoho_label": "Unit 3 - Full Bathroom",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Half_Baths",
-    "zoho_label": "Unit 3 - Half Bathroom",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Bedrooms",
-    "zoho_label": "Unit 3 - Bedrooms",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Garage",
-    "zoho_label": "Unit 3 - Garage",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Garage_Spaces",
-    "zoho_label": "Unit 3 Garage Spaces",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Carport",
-    "zoho_label": "Unit 3 - Carport",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Carport_Spaces",
-    "zoho_label": "Unit 3 Carport Spaces",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Garage_Desc",
-    "zoho_label": "Unit 3 Garage Description",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Carport_Desc",
-    "zoho_label": "Unit 3 Carport Description",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Additional_Parking",
-    "zoho_label": "Unit 3 Additional Parking",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Rooms",
-    "zoho_label": "Unit 3 Rooms",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_3_Equipment_Included",
-    "zoho_label": "Unit 3 Equipment Included",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 3"
-  },
-  {
-    "parameter_name": "Unit_4_Efficiency",
-    "zoho_label": "Unit 4 - Efficiency",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Furnished",
-    "zoho_label": "Unit 4 - Furnished",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Approx_Living_Area",
-    "zoho_label": "Unit 4 - Approx Living Area",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Current_Monthly_Gross_Income",
-    "zoho_label": "Unit 4 - Current Monthly Gross Income",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Full_Baths",
-    "zoho_label": "Unit 4 - Full Bathroom",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Half_Baths",
-    "zoho_label": "Unit 4 - Half Bathroom",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Bedrooms",
-    "zoho_label": "Unit 4 - Bedrooms",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Garage",
-    "zoho_label": "Unit 4 - Garage",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Garage_Spaces",
-    "zoho_label": "Unit 4 Garage Spaces",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Carport",
-    "zoho_label": "Unit 4 - Carport",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Carport_Spaces",
-    "zoho_label": "Unit 4 Carport Spaces",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Garage_Desc",
-    "zoho_label": "Unit 4 Garage Description",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Carport_Desc",
-    "zoho_label": "Unit 4 Carport Description",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Additional_Parking",
-    "zoho_label": "Unit 4 Additional Parking",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Rooms",
-    "zoho_label": "Unit 4 Rooms",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Unit_4_Equipment_Included",
-    "zoho_label": "Unit 4 Equipment Included",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Unit 4"
-  },
-  {
-    "parameter_name": "Features_Amenities",
-    "zoho_label": "Amenities",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Approval_Info",
-    "zoho_label": "Approval Information",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Bedroom_Desc",
-    "zoho_label": "Bedroom Description",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Boat_Dock_Info",
-    "zoho_label": "Boat / Dock Information",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Building_Style",
-    "zoho_label": "Building Style",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Community_Type",
-    "zoho_label": "Community Type",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Construction",
+    "parameter_name": "Additional_Information_Construction",
     "zoho_label": "Construction",
     "property_types": [
       "residential",
       "multi_family"
     ],
-    "section": "Features"
+    "section": "Additional Information"
   },
   {
-    "parameter_name": "Features_Cooling",
-    "zoho_label": "Cooling",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Dining_Description",
-    "zoho_label": "Dining Description",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Equipment_Appliances_Included",
-    "zoho_label": "Equipment/Appliances Included",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Exterior_Features",
-    "zoho_label": "Exterior Features",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Exterior_Finish",
-    "zoho_label": "Exterior Finish",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Floor_Plan_Type",
-    "zoho_label": "Floor Plan Type",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Flooring",
-    "zoho_label": "Flooring",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Gas",
-    "zoho_label": "Gas",
+    "parameter_name": "Additional_Information_Front_Door_Faces",
+    "zoho_label": "Front Door Faces",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Features"
+    "section": "Additional Information"
   },
   {
-    "parameter_name": "Features_Gas_Description",
-    "zoho_label": "Gas Description",
+    "parameter_name": "General_Information_Pool",
+    "zoho_label": "Pool",
     "property_types": [
       "residential",
-      "multi_family",
-      "land"
+      "multi_family"
     ],
-    "section": "Features"
+    "section": "General Information"
   },
   {
-    "parameter_name": "Features_Guest_House_Description",
-    "zoho_label": "Guest House Description",
+    "parameter_name": "General_Information_Pool_Type",
+    "zoho_label": "Pool Type",
     "property_types": [
-      "residential"
+      "residential",
+      "multi_family"
     ],
-    "section": "Features"
+    "section": "General Information"
   },
   {
-    "parameter_name": "Features_Heat",
-    "zoho_label": "Heat",
+    "parameter_name": "Features_Pool",
+    "zoho_label": "Pool",
     "property_types": [
       "residential",
       "multi_family"
@@ -1434,50 +609,57 @@
     "section": "Features"
   },
   {
-    "parameter_name": "Features_Interior_Features",
-    "zoho_label": "Interior Features",
+    "parameter_name": "Features_Pool_Sz",
+    "zoho_label": "Pool Size",
     "property_types": [
       "residential"
     ],
     "section": "Features"
   },
   {
-    "parameter_name": "Features_Irrigation",
-    "zoho_label": "Irrigation",
+    "parameter_name": "Features_Flrs",
+    "zoho_label": "Floors",
     "property_types": [
       "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Kitchen",
-    "zoho_label": "Kitchen",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Info_Available",
-    "zoho_label": "Information Available",
-    "property_types": [
       "multi_family"
     ],
     "section": "Features"
+  },
+  {
+    "parameter_name": "Additional_Information_Deed_Restrictions",
+    "zoho_label": "Deed Restrictions",
+    "property_types": [
+      "land"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Architecural_Review",
+    "zoho_label": "Architectural Review",
+    "property_types": [
+      "land"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Flood_Zone",
+    "zoho_label": "Flood Zone",
+    "property_types": [
+      "land"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Homeowners_Assoc",
+    "zoho_label": "Home Owner Association",
+    "property_types": [
+      "land"
+    ],
+    "section": "Additional Information"
   },
   {
     "parameter_name": "Features_Land",
-    "zoho_label": "Land",
-    "property_types": [
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Lot_Description",
-    "zoho_label": "Lot Description",
+    "zoho_label": "Land Features",
     "property_types": [
       "residential",
       "multi_family",
@@ -1486,56 +668,316 @@
     "section": "Features"
   },
   {
-    "parameter_name": "Features_Maintenance",
-    "zoho_label": "Maintenance",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Master_Bath_Description",
-    "zoho_label": "Master Bathroom Description",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Management",
-    "zoho_label": "Management",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Parking",
-    "zoho_label": "Parking",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Parking_Features",
-    "zoho_label": "Parking Features",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Possession",
-    "zoho_label": "Possession",
+    "parameter_name": "General_Information_Sq_Footage",
+    "zoho_label": "Square Footage",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Features"
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "General_Information_Source",
+    "zoho_label": "Source",
+    "property_types": [
+      "residential"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Approx_Living_Area_Sq_Ft",
+    "zoho_label": "Approximate Living Area Square Feet",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Room_Information_Living_Rm",
+    "zoho_label": "Living Room Dimensions",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Dr",
+    "zoho_label": "Dining Room Dimensions",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Kitchen",
+    "zoho_label": "Kitchen Dimensions",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Family_Rm",
+    "zoho_label": "Family Room Dimensions",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Rm",
+    "zoho_label": "Other Room 1",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_1_Name",
+    "zoho_label": "Other Room 1 Name",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_1_Dimensions",
+    "zoho_label": "Other Room 1 Dimensions",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_2",
+    "zoho_label": "Other Room 2",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_2_Name",
+    "zoho_label": "Other Room 2 Name",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_2_Dimensions",
+    "zoho_label": "Other Room 2 Dimensions",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_3",
+    "zoho_label": "Other Room 3",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_3_Name",
+    "zoho_label": "Other Room 3 Name",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_3_Dimensions",
+    "zoho_label": "Other Room 3 Dimensions",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_4",
+    "zoho_label": "Other Room 4",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_4_Name",
+    "zoho_label": "Other Room 4 Name",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Room_Information_Other_Room_4_Dimensions",
+    "zoho_label": "Other Room 4 Dimensions",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Room Information"
+  },
+  {
+    "parameter_name": "Features_Continued_Miscellaneous",
+    "zoho_label": "Miscellaneous",
+    "property_types": [
+      "land"
+    ],
+    "section": "Features Continued"
+  },
+  {
+    "parameter_name": "Remarks_Information_Remarks",
+    "zoho_label": "Public Remarks",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "Remarks Information"
+  },
+  {
+    "parameter_name": "Remarks_Information_Agent_Remarks",
+    "zoho_label": "Private Agent Remarks",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "Remarks Information"
+  },
+  {
+    "parameter_name": "Remarks_Information_Directions",
+    "zoho_label": "Directions",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "Remarks Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Furnishings",
+    "zoho_label": "Furnishings",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Window_Treatments",
+    "zoho_label": "Window Treatments",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Windows_And_Doors",
+    "zoho_label": "Windows And Doors",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Features_Continued_Windows_And_Doors",
+    "zoho_label": "Windows And Doors",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Ceiling_Fans",
+    "zoho_label": "Number of Ceiling Fans",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Appliances",
+    "zoho_label": "Appliances",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Number_Ranges",
+    "zoho_label": "Number of Ranges",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Number_Fridges",
+    "zoho_label": "Number of Fridges",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Inside_Features",
+    "zoho_label": "Inside Features",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Outside_Features",
+    "zoho_label": "Outside Features",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Stories",
+    "zoho_label": "Stories",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Unit_Flr",
+    "zoho_label": "Unit Floor",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Lndry",
+    "zoho_label": "Laundry",
+    "property_types": [
+      "residential",
+      "multi_family"
+    ],
+    "section": "Additional Information"
+  },
+  {
+    "parameter_name": "Additional_Information_Pets",
+    "zoho_label": "Pets",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Additional Information"
   },
   {
     "parameter_name": "Features_Restrictions",
@@ -1547,8 +989,8 @@
     "section": "Features"
   },
   {
-    "parameter_name": "Features_Road",
-    "zoho_label": "Road",
+    "parameter_name": "Features_Community_Info",
+    "zoho_label": "Community Information",
     "property_types": [
       "residential",
       "multi_family",
@@ -1557,767 +999,496 @@
     "section": "Features"
   },
   {
-    "parameter_name": "Features_Roof",
-    "zoho_label": "Roof",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Rooms_Additional",
-    "zoho_label": "Rooms - Additional",
+    "parameter_name": "Features_Miscellaneous",
+    "zoho_label": "Miscellaneous",
     "property_types": [
       "residential"
     ],
     "section": "Features"
   },
   {
-    "parameter_name": "Features_Private_Pool",
-    "zoho_label": "Private Pool",
+    "parameter_name": "Features_Miscellaneous_Multi_Family",
+    "zoho_label": "Miscellaneous",
     "property_types": [
-      "residential",
       "multi_family"
     ],
     "section": "Features"
   },
   {
-    "parameter_name": "Features_Private_Spa",
-    "zoho_label": "Private Spa",
+    "parameter_name": "Utility_Information_Heat",
+    "zoho_label": "Heat",
     "property_types": [
       "residential",
       "multi_family"
     ],
-    "section": "Features"
+    "section": "Utility Information"
   },
   {
-    "parameter_name": "Features_Security",
-    "zoho_label": "Security",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Sewer",
-    "zoho_label": "Sewer",
+    "parameter_name": "Utility_Information_Cooling",
+    "zoho_label": "Cooling",
     "property_types": [
       "residential",
-      "multi_family",
-      "land"
+      "multi_family"
     ],
-    "section": "Features"
+    "section": "Utility Information"
   },
   {
-    "parameter_name": "Features_Storm_Protection",
-    "zoho_label": "Storm Protection",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Terms",
-    "zoho_label": "Terms",
+    "parameter_name": "Utility_Information_Electric",
+    "zoho_label": "Electric",
     "property_types": [
       "residential",
-      "multi_family",
-      "land"
+      "multi_family"
     ],
-    "section": "Features"
+    "section": "Utility Information"
   },
   {
-    "parameter_name": "Features_Usage",
-    "zoho_label": "Usage",
-    "property_types": [
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Utilities_Available",
-    "zoho_label": "Utilities Available",
-    "property_types": [
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_View",
-    "zoho_label": "View",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Water",
+    "parameter_name": "Utility_Information_Water",
     "zoho_label": "Water",
     "property_types": [
       "residential",
-      "multi_family",
-      "land"
+      "multi_family"
     ],
-    "section": "Features"
+    "section": "Utility Information"
   },
   {
-    "parameter_name": "Features_Windows",
-    "zoho_label": "Windows",
+    "parameter_name": "Utility_Information_Sewer",
+    "zoho_label": "Sewer",
     "property_types": [
       "residential",
       "multi_family"
     ],
-    "section": "Features"
+    "section": "Utility Information"
   },
   {
-    "parameter_name": "Features_Waterfront",
-    "zoho_label": "Waterfront",
+    "parameter_name": "Utility_Information_Water_Land",
+    "zoho_label": "Water",
+    "property_types": [
+      "land"
+    ],
+    "section": "Utility Information"
+  },
+  {
+    "parameter_name": "Utility_Information_Sewer_Land",
+    "zoho_label": "Sewer",
+    "property_types": [
+      "land"
+    ],
+    "section": "Utility Information"
+  },
+  {
+    "parameter_name": "Utility_Information_Natural_Gas",
+    "zoho_label": "Natural Gas",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Features"
+    "section": "Utility Information"
   },
   {
-    "parameter_name": "Features_Gulf_Access",
-    "zoho_label": "Gulf Access",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Waterfront_Description",
-    "zoho_label": "Waterfront Description",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Gulf_Access_Type",
-    "zoho_label": "Gulf Access Type",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Features_Canal_Width",
-    "zoho_label": "Canal Width",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Features"
-  },
-  {
-    "parameter_name": "Financial_Information_Total_Tax_Bill",
-    "zoho_label": "Total Tax Bill",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Tax_Year",
-    "zoho_label": "Tax Year",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Tax_District",
-    "zoho_label": "Tax District",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Tax_Description",
-    "zoho_label": "Tax Description",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Mandatory_HOA",
-    "zoho_label": "Home Owners Association Mandatory",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Master_HOA",
-    "zoho_label": "Master Home Owners Association Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Master_Home_Owners_Association_Fee_Frequency",
-    "zoho_label": "Master Home Owners Association Fee Frequency",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_HOA_Fee",
-    "zoho_label": "Home Owners Association Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Home_Owners_Association_Fee_Frequency",
-    "zoho_label": "Home Owners Association Fee Frequency",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Mand_Club_Fee",
-    "zoho_label": "Mandatory Club Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Mandatory_Club_Fee_Frequency",
-    "zoho_label": "Mandatory Club Fee Frequency",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_One_Time_Mand_Club_Fee",
-    "zoho_label": "One Time Mandatory Club Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_One_Time_Land_Lease_Fee",
-    "zoho_label": "One Time Land Lease Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_One_Time_Rec_Lease_Fee",
-    "zoho_label": "One Time Recreational Lease Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_One_Time_Other_Fee",
-    "zoho_label": "One Time Other Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_One_Time_Special_Assessment",
-    "zoho_label": "One Time Special Assessment Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Transfer_Fee",
-    "zoho_label": "Transfer Fee",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Condo_Fee",
-    "zoho_label": "Condo Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Condo_Fee_Frequency",
-    "zoho_label": "Condo Fee Frequency",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Rec_Lease_Fee",
-    "zoho_label": "Recreational Lease Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Recreational_Lease_Fee_Frequency",
-    "zoho_label": "Recreational Lease Fee Frequency",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Special_Assess_Fee",
-    "zoho_label": "Special Assessment Fee $",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Special_Assessment_Fee_Frequency",
-    "zoho_label": "Special Assessment Fee Frequency",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Other_Fee",
-    "zoho_label": "Other Fee $",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Other_Fee_Frequency",
-    "zoho_label": "Other Fee Frequency",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Land_Lease_Fee",
-    "zoho_label": "Land Lease Fee $",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Land_Lease_Frequency",
-    "zoho_label": "Land Lease Frequency",
-    "property_types": [
-      "residential",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Application_Fee",
-    "zoho_label": "Application Fee $",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Annual_Food_Beverage_Minimum",
-    "zoho_label": "Annual Food & Beverage Minimum",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Leasing_On_New_Ownership",
-    "zoho_label": "Leasing on New Ownership",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Lease_Limits",
-    "zoho_label": "Lease Limits",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Number_Leases_Per_Year",
-    "zoho_label": "# Leases Per Year",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Min_Days_Of_Lease",
-    "zoho_label": "Minimum Days of Lease",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Subject_To_FIRPTA",
-    "zoho_label": "Subject to FIRPTA",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Housing_For_Older_Persons",
-    "zoho_label": "Housing For Older Persons",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Ann_Net_Op_Inc",
-    "zoho_label": "Annual Net Operating Income",
+    "parameter_name": "Utility_Information_Number_Elec_Mtrs",
+    "zoho_label": "Number of Electric Meters",
     "property_types": [
       "multi_family"
     ],
-    "section": "Financial Information"
+    "section": "Utility Information"
   },
   {
-    "parameter_name": "Financial_Information_Gross_Op_Inc",
-    "zoho_label": "Gross Operating Income",
+    "parameter_name": "Utility_Information_Number_Util_Mtrs",
+    "zoho_label": "Number of Utility Meters",
     "property_types": [
       "multi_family"
     ],
-    "section": "Financial Information"
+    "section": "Utility Information"
   },
   {
-    "parameter_name": "Financial_Information_Gross_Rental_Inc",
-    "zoho_label": "Gross Rental Income",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Curr_Other_Inc",
-    "zoho_label": "Current Other Income",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Annual_Exp",
-    "zoho_label": "Annual Expenses",
-    "property_types": [
-      "multi_family"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Subject_To_Lease",
-    "zoho_label": "Subject to Lease",
-    "property_types": [
-      "residential",
-      "multi_family"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Financial_Information_Tenant_Pays",
+    "parameter_name": "Features_Tenant_Pays",
     "zoho_label": "Tenant Pays",
     "property_types": [
       "multi_family"
     ],
-    "section": "Financial Information"
+    "section": "Features"
   },
   {
-    "parameter_name": "Financial_Information_Association_Management_Phone",
-    "zoho_label": "Association Management Phone",
+    "parameter_name": "Features_Continued_Owner_Pays",
+    "zoho_label": "Owner Pays",
     "property_types": [
-      "residential"
+      "multi_family"
     ],
-    "section": "Financial Information"
+    "section": "Features Continued"
   },
   {
-    "parameter_name": "Financial_Information_Seller_Flood_Insurance",
-    "zoho_label": "Seller Flood Insurance",
-    "property_types": [
-      "residential"
-    ],
-    "section": "Financial Information"
-  },
-  {
-    "parameter_name": "Syndication_Foreclosed_REO",
-    "zoho_label": "Foreclosed (REO)",
+    "parameter_name": "Office_Information_Showing_Phone_Number",
+    "zoho_label": "Showing Phone Number",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Syndication"
+    "section": "Office Information"
   },
   {
-    "parameter_name": "Syndication_Potential_Short_Sale",
-    "zoho_label": "Potential Short Sale",
+    "parameter_name": "Office_Information_Bonus",
+    "zoho_label": "Bonus",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Syndication"
+    "section": "Office Information"
   },
   {
-    "parameter_name": "Syndication_Auction",
-    "zoho_label": "Auction",
+    "parameter_name": "Office_Information_List_Date",
+    "zoho_label": "List date",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Syndication"
+    "section": "Office Information"
   },
   {
-    "parameter_name": "Syndication_Listing_On_Internet",
-    "zoho_label": "Listing on Internet",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Syndication"
-  },
-  {
-    "parameter_name": "Syndication_Address_On_Internet",
-    "zoho_label": "Address on Internet",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Syndication"
-  },
-  {
-    "parameter_name": "Syndication_Show_AVM_On_VOW",
-    "zoho_label": "Show Automated Valuation Model on Virtual Office Website",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Syndication"
-  },
-  {
-    "parameter_name": "Syndication_Internet_Sites",
-    "zoho_label": "Internet Sites",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Syndication"
-  },
-  {
-    "parameter_name": "Agent_Office_Information_Listing_Date",
-    "zoho_label": "Listing Date",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Agent & Office Information"
-  },
-  {
-    "parameter_name": "Agent_Office_Information_Listing_Term",
+    "parameter_name": "Office_Information_Listing_Term",
     "zoho_label": "Listing Term",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Agent & Office Information"
+    "section": "Office Information"
   },
   {
-    "parameter_name": "Agent_Office_Information_Plan_End_Date",
+    "parameter_name": "Office_Information_Plan_End_Date",
     "zoho_label": "Plan End Date",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Agent & Office Information"
+    "section": "Office Information"
   },
   {
-    "parameter_name": "Agent_Office_Information_Showing_Appointment_Required",
-    "zoho_label": "Showing Appointment Required",
+    "parameter_name": "Office_Information_Owner_Name_S",
+    "zoho_label": "Owner Name",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Agent & Office Information"
+    "section": "Office Information"
   },
   {
-    "parameter_name": "Agent_Office_Information_Showing_Appointment_Phone",
-    "zoho_label": "Showing Appointment Phone",
-    "property_types": [
-      "residential",
-      "multi_family",
-      "land"
-    ],
-    "section": "Agent & Office Information"
-  },
-  {
-    "parameter_name": "Agent_Office_Information_Showing_Instructions",
+    "parameter_name": "Office_Information_Showing_Instructions",
     "zoho_label": "Showing Instructions",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Agent & Office Information"
+    "section": "Office Information"
   },
   {
-    "parameter_name": "Agent_Office_Information_Listing_Type",
-    "zoho_label": "Listing Type",
+    "parameter_name": "Office_Information_Internet",
+    "zoho_label": "Internet",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Agent & Office Information"
+    "section": "Office Information"
   },
   {
-    "parameter_name": "Agent_Office_Information_Is_There_A_Sign_On_The_Property_With_Seller_Contact_Information",
-    "zoho_label": "Is there a sign on the property with seller contact info?",
+    "parameter_name": "Office_Information_Virtual_Office_Websites",
+    "zoho_label": "Virtual Office Websites",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Agent & Office Information"
+    "section": "Office Information"
   },
   {
-    "parameter_name": "Agent_Office_Information_Contact_Seller_For_Showing",
-    "zoho_label": "Contact Seller for Showing?",
+    "parameter_name": "Office_Information_Address_Display_Opt_In",
+    "zoho_label": "Address Display - Opt IN",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Office Information"
+  },
+  {
+    "parameter_name": "Office_Information_Blogging_Opt_In",
+    "zoho_label": "Blogging - Opt IN",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Office Information"
+  },
+  {
+    "parameter_name": "Office_Information_Market_Value_Opt_In",
+    "zoho_label": "Market Value – Opt IN",
+    "property_types": [
+      "residential"
+    ],
+    "section": "Office Information"
+  },
+  {
+    "parameter_name": "Office_Information_Address_Only_Opt_Out",
+    "zoho_label": "Address Only - Opt Out",
+    "property_types": [
+      "multi_family",
+      "land"
+    ],
+    "section": "Office Information"
+  },
+  {
+    "parameter_name": "Office_Information_Blogging_Opt_Out",
+    "zoho_label": "Blogging - Opt Out",
+    "property_types": [
+      "multi_family",
+      "land"
+    ],
+    "section": "Office Information"
+  },
+  {
+    "parameter_name": "Office_Information_Market_Value_Opt_Out",
+    "zoho_label": "Market Value – Opt Out",
+    "property_types": [
+      "multi_family",
+      "land"
+    ],
+    "section": "Office Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Taxes",
+    "zoho_label": "Taxes",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Agent & Office Information"
+    "section": "Financial Information"
   },
   {
-    "parameter_name": "Agent_Office_Information_Listing_Broker_Will_Be_Available_On_Contract_Presentation_And_Negotiations",
-    "zoho_label": "Listing Broker will be available on contract presentations and negotiations?",
+    "parameter_name": "Financial_Information_Exemptions",
+    "zoho_label": "Exemptions",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Agent & Office Information"
+    "section": "Financial Information"
   },
   {
-    "parameter_name": "Agent_Office_Information_Listing_Broker_Will_Perform_Post_Contract_Services_Follows_Up_Contract_To_Closing",
-    "zoho_label": "Listing Broker will perform post contract services (Follows-up contract to closing)?",
+    "parameter_name": "Financial_Information_Foreclosed_Reo",
+    "zoho_label": "Foreclosed/REO",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Agent & Office Information"
+    "section": "Financial Information"
   },
   {
-    "parameter_name": "Remarks_Property_Information",
-    "zoho_label": "Public Remarks",
+    "parameter_name": "Financial_Information_Short_Sale",
+    "zoho_label": "Short Sale",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Remarks"
+    "section": "Financial Information"
   },
   {
-    "parameter_name": "Remarks_Confidential_Remarks",
-    "zoho_label": "Private Agent Remark",
+    "parameter_name": "Financial_Information_Mortg",
+    "zoho_label": "Current Mortgage",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Remarks"
+    "section": "Financial Information"
   },
   {
-    "parameter_name": "Remarks_Driving_Information",
-    "zoho_label": "Directions",
+    "parameter_name": "Financial_Information_Assum",
+    "zoho_label": "Assume",
     "property_types": [
       "residential",
       "multi_family",
       "land"
     ],
-    "section": "Remarks"
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Nwfin",
+    "zoho_label": "New Financing",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Application_Fee_Required",
+    "zoho_label": "Application Fee",
+    "property_types": [
+      "residential",
+      "land"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Capital_Contribution",
+    "zoho_label": "Capital Contribution",
+    "property_types": [
+      "residential",
+      "land"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Minimum_Rental_Period",
+    "zoho_label": "Minimum Rental Period",
+    "property_types": [
+      "residential",
+      "land"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Frequency",
+    "zoho_label": "Frequency",
+    "property_types": [
+      "residential",
+      "land"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "General_Information_Mandatory_Monthly_Fee",
+    "zoho_label": "Mandatory Monthly Fee",
+    "property_types": [
+      "residential",
+      "land"
+    ],
+    "section": "General Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Mandatory_Monthly_Fee",
+    "zoho_label": "Mandatory Monthly Fee",
+    "property_types": [
+      "residential",
+      "land"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Mandatory_Monthly_Fee_Payable",
+    "zoho_label": "Monthly Mandatory Fee Payable",
+    "property_types": [
+      "residential",
+      "land"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Mandatory_Monthly_Fee_Includes",
+    "zoho_label": "Monthly Mandatory Fee Includes",
+    "property_types": [
+      "residential",
+      "land"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Gross_Operating_Income",
+    "zoho_label": "Gross Operating Income Amount",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Net_Operating_Income",
+    "zoho_label": "Net Operating Income Amount",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Re_Taxes",
+    "zoho_label": "Real Estate Taxes",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Pp_Taxes",
+    "zoho_label": "Personal Property Taxes",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Insurance",
+    "zoho_label": "Insurance",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Utilities",
+    "zoho_label": "Utilities Expenses",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Managemnt",
+    "zoho_label": "Management Expenses",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Services",
+    "zoho_label": "Services Expenses",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Repair_Main",
+    "zoho_label": "Repair/Maintenance Expenses",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Total_Exps",
+    "zoho_label": "Total Expenses",
+    "property_types": [
+      "multi_family"
+    ],
+    "section": "Financial Information"
+  },
+  {
+    "parameter_name": "Financial_Information_Property_Management_Co",
+    "zoho_label": "Property Management Company",
+    "property_types": [
+      "residential",
+      "multi_family",
+      "land"
+    ],
+    "section": "Financial Information"
   },
   {
     "parameter_name": "task_id",
