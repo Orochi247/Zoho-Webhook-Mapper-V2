@@ -64,7 +64,7 @@ from playwright.sync_api import sync_playwright
 
 WEBHOOK_URL = (
     "https://forms.zoho.com/houzeo/form/"
-    "FLIndianRiverCountyMLSDataInputForm/integrate"
+    "GreaterTylerAssociationofRealtorsTX/integrate"
     # The NABOR test form (Shreyan's default, as in the GitHub repo's app.py).
     # Pass --url for any other form.
 )
@@ -300,6 +300,70 @@ _SET_SELECT_BY_TEXT_JS = """
 _GET_OPTION_TEXTS_JS = "el => Array.from(el.options).map(o => o.text.trim())"
 
 
+# Fast-path support (see harvest_field_ids): one page-level read of every
+# row's native select. Each select holds only its currently selected option
+# (value = Zoho's internal field ID, text = field label), and Auto-Map
+# assigns each form field to exactly one row — so one read yields Zoho's
+# own label -> ID map for the whole form, without opening any dropdown.
+_HARVEST_OPTIONS_JS = """
+() => {
+  const out = [];
+  document.querySelectorAll("div[elname='webhookPayloadParam'] select[elname='param_fld_select']").forEach(sel => {
+    const o = sel.options[sel.selectedIndex];
+    out.push(o ? {value: o.value, text: o.text.trim()} : null);
+  });
+  return out;
+}
+"""
+
+
+# Set a row's dropdown by internal field ID instead of by label text.
+# Adds the option first when it is not already in the select (it never is:
+# the select holds only the currently selected option) — exactly what
+# Select2 itself does when a result is picked from the dropdown — then
+# sets the value and notifies Select2 and Zoho's listeners.
+_SET_SELECT_BY_VALUE_JS = """
+(el, value, label) => {
+  let opt = Array.from(el.options).find(o => o.value === value);
+  if (!opt) {
+    opt = new Option(label, value);
+    el.add(opt);
+  }
+  el.value = value;
+  if (window.jQuery) { window.jQuery(el).trigger('change'); }
+  el.dispatchEvent(new Event('change', {bubbles: true}));
+  el.dispatchEvent(new Event('input', {bubbles: true}));
+  const sel = el.options[el.selectedIndex];
+  return {found: true, value: el.value,
+          text: sel ? sel.text.trim() : ''};
+}
+"""
+
+
+def harvest_field_ids(page):
+    """Build Zoho's own label -> [internal field ID] map for this form.
+
+    One page.evaluate reads every row's native select; each holds only its
+    selected option, so the whole form's fields are harvested in a single
+    call. Returns ({normalised label: [values]}, rows_seen). A label maps
+    to several IDs when the builder has same-label fields (duplicates) —
+    those stay ambiguous and fall back to the Select2 UI path.
+    An empty map (read failed) is safe: select_right just skips this path.
+    """
+    try:
+        rows = page.evaluate(_HARVEST_OPTIONS_JS)
+    except Exception:
+        return {}, 0
+    by_label = {}
+    seen = 0
+    for r in rows or []:
+        if not r:
+            continue
+        seen += 1
+        by_label.setdefault(_norm_label(r["text"]), []).append(r["value"])
+    return by_label, seen
+
+
 def _norm_label(s):
     """Normalise a label for comparison: collapse whitespace runs and drop
     spaces around '/' — Zoho option text and file labels can differ only in
@@ -369,16 +433,23 @@ def _select_via_select2_ui(page, row, candidates):
     return None
 
 
-def select_right(page, row, candidates):
+def select_right(page, row, candidates, field_ids=None):
     """Select the Zoho field in this row's right dropdown. Returns the
     candidate that worked, or raises RuntimeError listing what was tried.
 
-    Primary path (confirmed DOM): the row contains a native
-    select[elname='param_fld_select'] hidden by Select2. Playwright's
-    select_option() can refuse hidden elements, so the value is set by
-    exact option TEXT in JS and a change event is fired for Select2.
-    If several options share the same text, the first is used and a
-    warning is printed — check those rows manually.
+    Three paths, fastest first (the Select2 UI path is only a last resort
+    — opening the dropdown, searching and clicking takes seconds per row):
+    1. The row's native select already holds the label (it is the row's
+       currently selected option): set it by exact option TEXT in JS.
+    2. The harvested label -> ID map (harvest_field_ids) has exactly one
+       internal ID for the label: add that option to the select and set
+       it by VALUE in JS, then verify by reading the selection back.
+       This is the usual case and costs one JS call per row — the old
+       speed. Ambiguous labels (same label on several builder fields)
+       skip this path.
+    3. Select2 UI: click the visible box, type the label, click the
+       result. Slow, but it is the only path that can disambiguate
+       same-label fields.
     """
     select = row.locator(FIELD_SELECT).first
     if select.count() > 0:
@@ -418,7 +489,25 @@ def select_right(page, row, candidates):
             # this Zoho page that list holds only the currently selected
             # option — the full field list loads only when the Select2
             # dropdown is opened — so a miss here does NOT mean the label
-            # is wrong. Try the visible Select2 dropdown before failing.
+            # is wrong. Try the harvested label -> ID map next: one JS
+            # call per row instead of opening the dropdown.
+            if field_ids:
+                for cand in candidates:
+                    ids = field_ids.get(_norm_label(cand))
+                    if not ids or len(ids) != 1:
+                        continue  # unknown label, or ambiguous duplicates
+                    try:
+                        result = select.evaluate(
+                            _SET_SELECT_BY_VALUE_JS, ids[0], cand)
+                    except Exception:
+                        result = None
+                    if (result and result.get("found")
+                            and result.get("value") == ids[0]
+                            and _norm_label(result.get("text", "")) == _norm_label(cand)):
+                        page.wait_for_timeout(SETTLE_MS)
+                        return cand
+                    # Verification failed: fall through to the UI path.
+            # Last resort: the visible Select2 dropdown.
             used = _select_via_select2_ui(page, row, candidates)
             if used:
                 return used
@@ -554,7 +643,7 @@ def main():
 
         def process_row(index, row, pair):
             fill_left(row, pair["parameter_name"])
-            used = select_right(page, row, pair["candidates"])
+            used = select_right(page, row, pair["candidates"], field_ids)
             print(f"[ok]   {index}: {pair['parameter_name']} -> {used}")
 
         def log_fail(index, pair, e):
@@ -571,6 +660,15 @@ def main():
                   "you clicked 'Auto-Map Fields'. Nothing was filled.")
             ctx.close()
             return
+
+        # Fast path: harvest every row's selected option once (one JS call)
+        # into a label -> internal-ID map, so most rows are set by JS
+        # instead of opening the Select2 dropdown for each one.
+        field_ids, harvested = harvest_field_ids(page)
+        print(f"Harvested {len(field_ids)} unique labels from {harvested} row(s).")
+        if not field_ids:
+            print("Harvest came back empty — every row will use the slower "
+                  "Select2 dropdown path. Check the page loaded fully.")
 
         for offset, pair in enumerate(pairs):
             index = args.start + offset
